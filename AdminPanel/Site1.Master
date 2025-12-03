@@ -1,0 +1,77 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="SpeakBook.AdminPanel.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+
+     <head runat="server">
+     <link rel="stylesheet" href="Main.css">
+     <meta name="viewport" content="width=1200, user-scalable=yes" />
+    <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+    <title>Admin! SpeakBook</title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+       
+         <div>
+                   <div>
+
+            <nav class="sidebar">
+        
+        <div class="menu-bar">
+            <div class="menu">
+                <ul class="menu-links">
+                   
+                    <li id="liDashboard" runat="server" class="nav-link">
+                        <a href="Dashboard.aspx">
+                            <i class='bx bx-home-alt icon' ></i>
+                            <span class="text nav-text">Dashboard</span>
+                        </a>
+                    </li>
+
+                     <li id="liNotifications" runat="server" class="nav-link">
+                      <a href="Users.aspx">
+                       <i class='bx bx-user icon' ></i>
+                      <span class="text nav-text">Users</span>
+                      </a>
+                      </li>
+
+
+                      <li id="li1111111" runat="server" class="nav-link">
+                          <a href="Feedback.aspx">
+                         <i class='bx bx-plus icon' ></i>
+                       <span class="text nav-text">Feedback</span>
+                         </a>
+                         </li>
+
+                      <li id="li2" runat="server" class="nav-link">
+                       <a href="Subscription.aspx">
+                    <i class='bx bx-show icon' ></i>
+                        <span class="text nav-text">Subscribers</span>
+                     </a>
+                     </li>
+
+                      <li id="li878" runat="server" class="nav-link">
+                       <a href="Transactions.aspx">
+                    <i class='bx bx-transfer icon'></i>
+                        <span class="text nav-text">Transactions</span>
+                     </a>
+                     </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+             <section class="home">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+                  </section>
+        </div>
+        </div>
+
+    </form>
+</body>
+</html>
